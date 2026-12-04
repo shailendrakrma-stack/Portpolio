@@ -1,0 +1,171 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family : Arial, sans-serif;
+    background: #020617;
+    color: #e3e8ef;);
+}
+.navbar{
+    height: 80px;
+    background: #1e3a8a;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    background: #020617;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.logo{
+    font-size: 24px;
+}    
+ li img{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+
+}
+
+.logo span{
+    color: #766007;
+}
+
+.navbar ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+
+}
+
+.Navbar a:hover{
+    color: #1b6b8d;
+}
+.login-btn{
+    border: 1px solid #38bdf8;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+.hero{
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+}
+
+.hero-text{
+    color:#cbd5e1;
+    font-size: 18px;
+    margin: 12px 0;
+    text-align: center;
+    
+    
+}
+.hero h1{
+    font-size: 48px;
+    color: #facc15;
+}
+.hero h2{
+    font-size: 40px;
+    color: antiquewhite;
+}
+
+.btn{
+    display: inline-block;
+    Margin-top: 20px;
+    padding: 10px 20px;
+    background: #38bdf8;
+    Text-decoration: none;
+    color: white;
+    border-radius: 20px;
+    font-weight: bold;
+}
+Section{
+    padding: 100px 10%;
+    Text-align: center;
+
+}
+Section h2{
+    font-size: 36px;
+    margin-bottom: 20px;
+    COLOR: #b9cad0;
+}
+.card{
+    width: 300px;
+    padding: 30px;
+    background: #1e3a8a;
+    border-radius: 10px;
+    transition: 0.3s;
+    margin: 10px;
+    
+}
+.card:hover{
+    transform: translateY(-10px);
+    
+}
+.card p{
+    color: #cbd5e1;
+    margin-bottom: 20px;
+}
+
+button{
+    padding: 10px 20px;
+    background: #38bdf8;
+    border: none;
+    border-radius: 20px;;
+    cursor: pointer;
+}
+
+form{
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+input, textarea{
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+}
+textarea{
+    resize: none;
+    height: 130px;
+}
+form button{
+    padding: 15px;
+    font-size: 16px;
+}
+footer{
+    text-align: center;
+    padding: 20px;
+    background: #020617;
+    color: #e3e8ef;
+}
+
+@media (max-width: 700px){
+    .navbar ul{
+        gap: 10px;
+    }
+
+
+    .hero h1{
+        font-size: 38px;
+    }
+
+    .navber{
+        padding: 0 4%;
+    }
+}
